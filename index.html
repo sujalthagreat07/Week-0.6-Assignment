@@ -1,37 +1,43 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Online Business Card | Sujal Tamang</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Menu -->
+    <!-- NAVIGATION MENU -->
     <nav class="navigation">
+
         <a href="#profile-name">Home</a>
         <a href="#contact">Contact</a>
         <a href="#about-name">About</a>
         <a href="#hobbies">Hobbies</a>
         <a href="#gallery">Gallery</a>
 
-        <!-- Week 11: Dark Mode -->
+        <!-- WEEK 11: DARK MODE -->
         <button id="theme-toggle" type="button">
             Toggle Dark Mode
         </button>
+
     </nav>
 
 
     <main class="content-wrapper">
 
+
         <!-- CARD 1: PERSONAL BUSINESS CARD -->
         <section class="business-card">
 
             <div class="profile">
+
                 <p class="label">ONLINE BUSINESS CARD</p>
 
                 <h1 id="profile-name">Sujal Tamang</h1>
@@ -40,23 +46,30 @@
                     Computer Engineering Student
                 </p>
 
-                <p class="location">Seoul, Korea</p>
+                <p class="location">
+                    Seoul, Korea
+                </p>
 
                 <img
                     class="profile-image"
                     src="profile.jpg"
                     alt="Profile photo of Sujal Tamang"
                 >
+
             </div>
 
             <hr>
 
+
             <!-- CONTACT FORM -->
             <div class="contact" id="contact">
+
                 <h2>Get in Touch</h2>
 
                 <form class="contact-form">
+
                     <div class="name-fields">
+
                         <input
                             type="text"
                             name="firstName"
@@ -72,6 +85,7 @@
                             aria-label="Last Name"
                             required
                         >
+
                     </div>
 
                     <input
@@ -82,9 +96,14 @@
                         required
                     >
 
-                    <button type="submit">Send Message</button>
+                    <button type="submit">
+                        Send Message
+                    </button>
+
                 </form>
+
             </div>
+
 
             <footer>
                 <p>Software Engineering • Web Development</p>
@@ -93,10 +112,12 @@
         </section>
 
 
+
         <!-- CARD 2: ABOUT ME -->
         <section class="business-card second-card" id="about">
 
             <div class="profile">
+
                 <p class="label">ABOUT ME</p>
 
                 <h2 id="about-name">Sujal Tamang</h2>
@@ -105,12 +126,17 @@
                     Computer Engineering Student
                 </p>
 
-                <p class="location">Seoul, Korea</p>
+                <p class="location">
+                    Seoul, Korea
+                </p>
+
             </div>
 
             <hr>
 
+
             <div class="contact">
+
                 <h2>My Goals & Vision</h2>
 
                 <p class="about-description">
@@ -142,7 +168,9 @@
                     exploring different perspectives, and making a
                     positive contribution to the global community.
                 </p>
+
             </div>
+
 
             <footer>
                 <p>Learning • Creating • Connecting • Growing</p>
@@ -151,10 +179,12 @@
         </section>
 
 
+
         <!-- WEEK 12: HOBBY LIST -->
         <section class="business-card hobby-card" id="hobbies">
 
             <div class="profile">
+
                 <p class="label">WEEK 12 • ARRAYS AND LOOPS</p>
 
                 <h2>My Hobbies & Interests</h2>
@@ -162,12 +192,14 @@
                 <p class="card-info">
                     Things I enjoy learning, exploring, and doing.
                 </p>
+
             </div>
 
             <hr>
 
-            <!-- JavaScript generates the list here -->
+            <!-- JAVASCRIPT GENERATES THE HOBBY LIST -->
             <div id="hobby-list"></div>
+
 
             <footer>
                 <p>My Interests • My Lifestyle • My Journey</p>
@@ -176,10 +208,12 @@
         </section>
 
 
-        <!-- WEEK 12: FIVE-PHOTO GALLERY -->
+
+        <!-- WEEK 12 + WEEK 13: PHOTO GALLERY -->
         <section class="business-card gallery-card" id="gallery">
 
             <div class="profile">
+
                 <p class="label">MY PHOTO COLLECTION</p>
 
                 <h2>My Gallery</h2>
@@ -188,10 +222,13 @@
                     A collection of moments, experiences,
                     and memories.
                 </p>
+
             </div>
 
             <hr>
 
+
+            <!-- GALLERY CONTAINER -->
             <div class="gallery-container">
 
                 <img
@@ -200,7 +237,14 @@
                     alt="My gallery photo 1"
                 >
 
-                <p id="photo-counter">Photo 1 of 5</p>
+                <!-- WEEK 13: SYNCHRONIZED DESCRIPTION -->
+                <p id="photo-description">
+                    A special moment from my photo collection.
+                </p>
+
+                <p id="photo-counter">
+                    Photo 1 of 5
+                </p>
 
                 <button id="next-photo" type="button">
                     Next Photo →
@@ -208,17 +252,20 @@
 
             </div>
 
+
             <footer>
                 <p>Memories • Experiences • Inspiration</p>
             </footer>
 
         </section>
 
+
     </main>
 
 
-    <!-- JavaScript -->
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
+
 </html>
