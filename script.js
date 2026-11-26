@@ -78,12 +78,12 @@ if (themeButton) {
 
 /* ========================================
    WEEK 12: ARRAYS AND LOOPS
-   STEP 1: HOBBY LIST RENDERING
+   STEP 1: HOBBY LIST
 ======================================== */
 
-// Step 1: Create an array of hobbies
+// Create an array containing my interests
 
-const hobbies = [
+const interests = [
     "Photography",
     "Playing Guitar",
     "Traveling",
@@ -92,32 +92,34 @@ const hobbies = [
 ];
 
 
-// Step 2: Find the HTML container
+// Find the HTML container
 
 const listContainer = document.getElementById("hobby-list");
 
 
-// Step 3: Create an unordered list
-
-const ul = document.createElement("ul");
-
-
-// Step 4: Use a for loop to display each hobby
-
-for (let i = 0; i < hobbies.length; i++) {
-
-    const li = document.createElement("li");
-
-    li.textContent = hobbies[i];
-
-    ul.appendChild(li);
-
-}
-
-
-// Step 5: Display the list on the website
+// Check if the container exists
 
 if (listContainer) {
+
+    // Create an unordered list
+
+    const ul = document.createElement("ul");
+
+
+    // Use a for loop to display each interest
+
+    for (let i = 0; i < interests.length; i++) {
+
+        const li = document.createElement("li");
+
+        li.textContent = interests[i];
+
+        ul.appendChild(li);
+
+    }
+
+
+    // Display the list on the website
 
     listContainer.appendChild(ul);
 
@@ -126,10 +128,9 @@ if (listContainer) {
 
 /* ========================================
    WEEK 12: FIVE-PHOTO IMAGE GALLERY
-   OPTIONAL EXTENSION
 ======================================== */
 
-// Step 1: Create an array containing five images
+// Create an array containing five images
 
 const images = [
     "first.jpg",
@@ -140,12 +141,12 @@ const images = [
 ];
 
 
-// Step 2: Start from the first image
+// Start from the first image
 
 let currentIndex = 0;
 
 
-// Step 3: Find the gallery HTML elements
+// Find the gallery HTML elements
 
 const galleryImage = document.getElementById("gallery-image");
 
@@ -154,30 +155,85 @@ const nextButton = document.getElementById("next-photo");
 const photoCounter = document.getElementById("photo-counter");
 
 
-// Step 4: Check that gallery elements exist
+/* ========================================
+   WEEK 13: TWO-ARRAY PARALLEL SYNC
 
-if (galleryImage && nextButton && photoCounter) {
+   Array 1: images
+   Array 2: hobbies
 
-    // Step 5: Display the current image
+   Both arrays use the same currentIndex.
+======================================== */
+
+// Create an array containing five descriptions
+
+const hobbies = [
+
+    "A special moment that represents my memories and experiences.",
+
+    "Exploring new places and discovering different perspectives.",
+
+    "Enjoying creativity and capturing meaningful moments.",
+
+    "Learning, growing, and experiencing something new.",
+
+    "Creating memories and sharing my journey with the world."
+
+];
+
+
+// Find the description HTML element
+
+const photoDescription =
+    document.getElementById("photo-description");
+
+
+// Check that all gallery elements exist
+
+if (
+    galleryImage &&
+    nextButton &&
+    photoCounter &&
+    photoDescription
+) {
+
+    // Function to display the current image and description
 
     function showPhoto() {
 
+        // Display the current image
+
         galleryImage.src = images[currentIndex];
+
+
+        // Update the image description
 
         galleryImage.alt =
             "My gallery photo " + (currentIndex + 1);
 
+
+        // Display the matching description
+
+        photoDescription.textContent =
+            hobbies[currentIndex];
+
+
+        // Update the photo counter
+
         photoCounter.textContent =
-            "Photo " + (currentIndex + 1) + " of " + images.length;
+            "Photo " + (currentIndex + 1) +
+            " of " + images.length;
 
     }
 
 
-    // Step 6: Add a click event listener
+    // Add a click event listener to the Next Photo button
 
     nextButton.addEventListener("click", function() {
 
+        // Move to the next image
+
         currentIndex++;
+
 
         // Return to the first image after the last image
 
@@ -187,23 +243,27 @@ if (galleryImage && nextButton && photoCounter) {
 
         }
 
+
+        // Update image, description, and counter
+
         showPhoto();
 
     });
 
 
-    // Step 7: Check if an image cannot be loaded
+    // Check if an image cannot be loaded
 
     galleryImage.addEventListener("error", function() {
 
         console.error(
-            "Image could not be loaded: " + images[currentIndex]
+            "Image could not be loaded: " +
+            images[currentIndex]
         );
 
     });
 
 
-    // Step 8: Display the first image when the page loads
+    // Display the first image when the page loads
 
     showPhoto();
 
